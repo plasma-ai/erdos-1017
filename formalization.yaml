@@ -17,12 +17,10 @@ project:
     fractional-to-integral transfer of Balogh, He, Krueger, Nguyen and Wigal
     that it needs.
   authors:
-    - "Ryan Pettry"
+    - "Plasma AI"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "Ryan Pettry"
-    - "Jacob Parish"
-    - "Andrew Turner"
+    - "Plasma AI"
 
 classification:
   arxiv: ["math.CO"]
