@@ -100,3 +100,14 @@ lake build
 The full build includes `Challenge` and therefore reports its intentional `sorry` warning. The proof in `Solution` can also be built directly with `lake build Solution`.
 
 The certificate modules make the full build memory-intensive. Lake runs one `lean` process per worker thread, so cap the thread count to fit the available memory, for example with `LEAN_NUM_THREADS=4 lake build`. With `LEAN_NUM_THREADS=4`, a full build from a fresh clone, after `lake exe cache get`, took 34 minutes on an Apple silicon Mac with 32 GB of memory, and the combined memory of its `lean` and `lake` processes peaked at about 10 GB.
+
+## Citation
+
+```bibtex
+@misc{PlasmaAI:erdos-1017,
+  author = {{Plasma AI}},
+  title = {{Erdős Problem 1017: clique partitions of graphs of given size}},
+  howpublished = {\url{https://github.com/plasma-ai/erdos-1017}},
+  year = {2026}
+}
+```
